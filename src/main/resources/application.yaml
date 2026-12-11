@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: corporate-service
+fcubs:
+  username: ${FCUBS_USERNAME:TAKEON02}
+  password: ${FCUBS_PASSWORD:Oracle@2}
+  service: ${FCUBS_SERVICE:FCUBSLDService}
+  corporateServiceUrl: ${FCUBS_URL:http://10.1.12.71:8101/FCUBSLDService/FCUBSLDService}
+  source: ${FCUBS_SOURCE:FCAT}
+  ubscomp: ${FCUBS_UBSCOMP:FCUBS}
+  msgid: ${FCUBS_MSGID:}
+  correlid: ${FCUBS_CORRELID:}
+  userid: ${FCUBS_USERID:${FCUBS_USERNAME:TAKEON02}}
+  moduleid: ${FCUBS_MODULEID:}
+  branch: ${FCUBS_BRANCH:100}
+
+server:
+  port: 9092
